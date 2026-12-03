@@ -55,7 +55,7 @@
     .row.justify-content-center
       .col-xl-10
         #t_5_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-          h2 5.1 Factores de Riesgos SST
+          h2 5.1 Factores de riesgos SST
     
     .row.justify-content-center.align-items-center.mb-5
       .col-10.col-md-6.col-lg-2

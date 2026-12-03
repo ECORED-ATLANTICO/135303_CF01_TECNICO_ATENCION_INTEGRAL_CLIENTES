@@ -39,6 +39,13 @@ export default {
         numero: '1',
         titulo: 'Información',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '1.1',
+            titulo: 'Tipos de información',
+            hash: 't_1_1',
+          },
+        ],
       },
       {
         nombreRuta: 'tema2',
@@ -116,7 +123,7 @@ export default {
         subMenu: [
           {
             numero: '5.1',
-            titulo: 'Factores de Riesgo SST',
+            titulo: 'Factores de riesgos SST',
             hash: 't_5_1',
           },
           {

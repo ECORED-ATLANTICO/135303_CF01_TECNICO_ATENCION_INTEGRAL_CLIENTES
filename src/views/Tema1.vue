@@ -14,7 +14,7 @@
 
       .col-lg-7
         p La información es un tema de alto interés en el contexto empresarial, ya que es la base para tomar decisiones. Sin embargo, se debe mencionar primero el concepto de “datos” porque estos son los que posibilitan la existencia de la información.
-        p.mb-0 Los datos son números, cifras, incluso palabras, que están almacenados en algún repositorio. En términos técnicos, son la representación de una variable cuantitativa (números) o cualitativa (cualidades o características). Teniendo presente lo referenciado, se puede afirmar que la información es un conjunto de datos con contexto o significado. A modo de ejemplo, se tiene los siguientes casos:
+        p.mb-0 Los datos son números, cifras, incluso palabras, que están almacenados en algún repositorio. En términos técnicos, son la representación de una variable cuantitativa (números) o cualitativa (cualidades o características). Teniendo presente lo referenciado, se puede afirmar que la información es un conjunto de datos con contexto o significado. A modo de ejemplo, se tienen los siguientes casos:
 
     .titulo-sexto.color-acento-contenido
       h5 Tabla 1.
@@ -36,7 +36,7 @@
                 td.p-4 El día de hoy se vendieron 16 pares de tenis.
               tr
                 th 12
-                td.p-4 El fin de semana el punto de venta estará abierto durante 12 horas.
+                td.p-4 El fin de semana, el punto de venta estará abierto durante 12 horas.
               tr
                 th Servicial
                 td.p-4 María Valentina es la agente de atención al cliente más servicial.
@@ -47,7 +47,7 @@
 
     .row.justify-content-center.align-items-center(data-aos="fade-up").mb-4.mb-lg-5
       .col-lg-10
-        p.mb-4 En la tabla anterior está la relación entre ambos conceptos. Por una parte, se cuentan con cuatro datos, tres de ellos cuantitativos ($200.000, 16 y 12) y uno de ellos cualitativo (Servicial). En este sentido, el usuario de la información solo tiene esa visualización sin mayor contexto. Cuando se toman estos datos y se les da un alcance o se asocian a una situación se identifica la importancia de cada dato y se pasa ahora a hacer mención de información.
+        p.mb-4 En la tabla anterior está la relación entre ambos conceptos. Por una parte, se cuentan con cuatro datos, tres de ellos cuantitativos ($200.000, 16 y 12) y uno de ellos cualitativo (Servicial). En este sentido, el usuario de la información solo tiene esa visualización sin mayor contexto. Cuando se toman estos datos y se les da un alcance o se asocian a una situación, se identifica la importancia de cada dato y se pasa ahora a hacer mención de información.
 
 
         .bloque-texto-g.bloque-texto-g--inverso.color-secundario-s2.p-3.p-sm-4.p-md-5.z-2
@@ -55,9 +55,9 @@
             :style="{'background-image': `url(${require('@/assets/curso/tema1/t1-1.png')})`}"
           )
           .bloque-texto-g__texto.p-4
-            p.d-block.mb-4 En el contexto de la atención al cliente la información es vital, dado que es lo que motiva la interacción y el interés entre:
-            p.d-block.mb-4 Emisor - quien emite el mensaje comunicacional, generalmente, es el agente de servicio.
-            p Receptor - quien recibe la información, usualmente el cliente.
+            p.d-block.mb-4 En el contexto de la atención al cliente, la información es vital, dado que es lo que motiva la interacción y el interés entre:
+            p.d-block.mb-4 Emisor: quien emite el mensaje comunicacional, generalmente, es el agente de servicio.
+            p Receptor: quien recibe la información, usualmente el cliente.
 
     .fullwidth-bg.fullwidth-bg--1
     .row.justify-content-center.align-items-center.z-2.mb-5
@@ -74,7 +74,7 @@
     #t_1_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 1.1 Tipos de información
 
-    p.mb-5 Existen diferentes tipos de información, los cuales se pueden clasificar desde diferentes perspectivas, según su fuente, el objeto comunicacional, criterios de programación en sistemas, entre otros; sin embargo, la clasificación más referenciada a nivel empresarial es la asociada con la relación que existe entre quien la produce / publica (emisor) y los potenciales usuarios requirentes (receptores), esta clasificación se evidencia a continuación:
+    p.mb-5 Existen diferentes tipos de información, los cuales se pueden clasificar desde diferentes perspectivas, según su fuente, el objeto comunicacional, criterios de programación en sistemas, entre otros; sin embargo, la clasificación más referenciada a nivel empresarial es la asociada con la relación que existe entre quien la produce/publica (emisor) y los potenciales usuarios requirentes (receptores). Esta clasificación se evidencia a continuación:
 
     TabsA.color-primario.mb-5(data-aos="fade-down")
       .tarjeta.bg-color-primario-p1.p-4(titulo="Información confidencial")
@@ -84,7 +84,7 @@
               img.img140(src='@/assets/curso/tema1/t1-3.svg', alt='Texto que describa la imagen')
           .col-12.col-lg-9    
             h4 Información confidencial
-            p.mb-0 Corresponde a aquella información que dado su nivel de seguridad, peligrosidad o exclusividad solo puede ser consultada por ciertas personas con accesos específicos al repositorio donde se encuentra alojada.
+            p.mb-0 Corresponde a aquella información que, dado su nivel de seguridad, peligrosidad o exclusividad, solo puede ser consultada por ciertas personas con accesos específicos al repositorio donde se encuentra alojada.
       .tarjeta.bg-color-primario-p1.p-4(titulo="Información pública")
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
