@@ -10,7 +10,7 @@
     .row.mb-5.align-items-center.justify-content-center
       .col-12.col-sm-8.col-lg-4.mb-3.mb-lg-0(data-aos="fade-right")
         figure.justify-center
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema4/t4-1.png', alt='Texto que describa la imagen')
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema4/t4-1.png', alt='')
       .col-12.col-lg-8(data-aos="fade-left")
         p Lograr una buena comunicación con el cliente es construir una buena relación con él, dicha comunicación debe ser fluida, pero ante todo muy clara y asertiva, se debe concebir que principalmente esta relación es humana: entre dos personas que tienen unas expectativas que se deben escuchar y respetar, lograr esto redunda en una buena prestación del servicio al cliente.
         .row.align-items-center
@@ -27,7 +27,7 @@
           .row.justify-content-around.align-items-center
             .d-none.d-lg-block.col-lg-3
               figure
-                img(src="@/assets/curso/tema4/1.png", alt="Imagen de acompañamiento")
+                img(src="@/assets/curso/tema4/1.png", alt="")
             .col-lg-7
               ol.lista-ol--cuadro
                 li.d-flex 
@@ -65,7 +65,7 @@
         p El servicio al cliente es la interacción entre el comprador de un producto y la empresa que lo vende. Un buen servicio de atención al cliente es fundamental para el éxito de la empresa, ya que garantiza la fidelidad a la marca de un cliente a otro. Las innovaciones recientes se han centrado en la automatización de los sistemas de atención al cliente, pero el elemento humano es, en algunos casos, indispensable. La política de inclusión en el servicio al cliente crea un ambiente diverso ofreciendo mayores oportunidades a sus colaboradores y genera oportunidades de mejorar la vida laboral.
       .col-10.col-md-6.col-lg-2
         figure
-          img(data-aos="fade-down-right", src="@/assets/curso/tema4/2.png", alt="imagen de acompañamiento")
+          img(data-aos="fade-down-right", src="@/assets/curso/tema4/2.png", alt="")
     
     separador
 
@@ -120,7 +120,7 @@
       .row.justify-center
         .col-12.col-md-8.col-lg-5.col-xl-4
           figure
-            img(src='@/assets/curso/tema4/t4-13.svg' alt='AvatarTop')
+            img(src='@/assets/curso/tema4/t4-13.svg' alt='')
         .col-12.col-lg-7.col-xl-7.align-items-center
           div.p-5
             h5 ¿El contexto que se presenta es falla de atención al cliente o una falla de servicio al cliente?
@@ -166,21 +166,21 @@
               p Describe la forma en que se debe realizar el saludo, teniendo presente la actitud del colaborador para con el cliente y el acercamiento haciendo uso del guion establecido por la organización, hacer contacto visual con el cliente.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema4/6.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema4/6.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Comportamiento
               p Describe las acciones, comportamiento y actitudes que se deben tener durante la atención, por parte del personal de atención.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema4/7.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema4/7.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Despedida
               p Se establece la forma de despedida, haciendo uso del protocolo y del guion establecido para el cierre del contacto.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema4/8.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema4/8.png', alt='')
     .row.justify-content-center
       .col-xl-10
         h4(data-aos='zoom-in-right').mb-4.mb-lg-5
@@ -252,7 +252,7 @@
       .row.justify-center(data-aos="fade-right")
         .col-12.col-sm-8.col-lg-3
           figure
-            img(src='@/assets/curso/tema2/t2-67.svg' alt='AvatarTop')
+            img(src='@/assets/curso/tema2/t2-67.svg' alt='')
         .col-12.col-lg-9.align-items-center(data-aos="fade-left")
           div.mt-4.p-5
             h3 Importante
@@ -267,7 +267,7 @@
     .row.mb-5.align-items-center.z-2.justify-content-center
       .col-12.col-sm-8.col-lg-4(data-aos="fade-right")
         figure.justify-center
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema4/t4-30.png', alt='Texto que describa la imagen')
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema4/t4-30.png', alt='')
       .col-12.col-lg-8(data-aos="fade-left")
         p Como sabemos, las relaciones son muy importantes en el sector de los servicios. El triángulo de los servicios describe todas las relaciones que existen entre la empresa, los empleados y los clientes. Además, también destaca la importancia de los sistemas en un sector de servicios y cómo estos sistemas ayudan a conseguir la satisfacción del cliente.
         p.mb-0 El triángulo del servicio puede utilizarse también para comercializar el servicio entre los consumidores. Depende completamente de la interacción que se produce entre el cliente y el proveedor de servicios. Se explica cada una de estas interacciones en detalle y también el cómo comercializar con el cliente en función de la interacción.
@@ -293,42 +293,42 @@
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/t4-32.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/t4-32.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 Una de las cosas más importantes es comunicar la estrategia de servicio a los clientes. La mayoría de las empresas de comercio electrónico trabajan hoy en día para convencer a los clientes de que compren únicamente en su portal. Para ello, comunican a los clientes diversas ventajas de servicio.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="De la empresa a los empleados")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/10.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/10.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 Otra relación importante en el triángulo del servicio es la que existe entre la empresa y los empleados. Imagine una compañía aérea en la que los propios auxiliares de vuelo están frustrados con la empresa. Usted, como cliente, acabará recibiendo los peores servicios.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="De la empresa a los sistemas")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/11.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/11.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 Para mantener a los clientes contentos, hay que desarrollar sistemas eficaces y productivos. Imagínese su banco en los años 60, donde todo se hacía en papel. Si quería transferir dinero, tenía que rellenar muchos formularios, y el destinatario tenía que rellenar muchos formularios. En definitiva, era un proceso tedioso.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="De los clientes a los sistemas")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/12.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/12.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 Aunque la construcción de sistemas es importante, estos sistemas deben ser más útiles para los clientes. Tomando el mismo ejemplo de los sistemas bancarios anteriores, es sorprendente que incluso hoy en día, cuando se va a un banco, haya una cola. Fíjese en las tiendas minoristas. Siempre hay una gran cola para pasar por caja.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="Los empleados al sistema")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/13.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/13.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 Los sistemas no sólo dejan frustrados a los clientes, sino también a los empleados. Imagine un McDonald's en el que los pedidos tomados en la recepción no llegan a la cocina. O imagine un centro de servicios en el que, aunque haya introducido una reclamación, el empleado no recibe su queja y, por tanto, no le llama. En última instancia, es el empleado con el que te vas a enfadar.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="Empleado-cliente")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
                 figure
-                  img.img140.mx-auto(src='@/assets/curso/tema4/14.svg', alt='Texto que describa la imagen')
+                  img.img140.mx-auto(src='@/assets/curso/tema4/14.svg', alt='')
               .col-12.col-lg-9
                 p.mb-0 La interacción entre el empleado y el cliente también se conoce como el "momento de la verdad" o los "incidentes críticos". Un solo cliente puede quedar insatisfecho con la forma en que el empleado le ha tratado. O ese único cliente puede comprar mucho material en la misma tienda, porque el empleado le trató como un rey o una reina.
 
@@ -346,7 +346,7 @@
               p.mb-0 Existen 3 tipos de #[em marketing] que se dan dentro del triángulo de servicios:
       .col-10.col-md-6.col-lg-2.d-none.d-lg-block
         figure
-          img(data-aos="fade-down-right", src="@/assets/curso/tema4/15.png", alt="texto alt")
+          img(data-aos="fade-down-right", src="@/assets/curso/tema4/15.png", alt="")
     
 
     .bloque-texto-g.bgr.p-3.p-sm-4.p-md-5.mb-5
@@ -375,7 +375,7 @@
         p Las distintas formas de #[em marketing] interactivo incluyen la venta personal, la atención al cliente y la interacción con los clientes en las redes sociales u otras plataformas interactivas de este tipo.
       .col-10.col-md-6.col-lg-3
         figure
-          img(data-aos="fade-down-right", src="@/assets/curso/tema4/17.png", alt="imagen de acompañamiento")
+          img(data-aos="fade-down-right", src="@/assets/curso/tema4/17.png", alt="")
     
     separador
 
@@ -392,7 +392,7 @@
               p El servicio de atención al cliente ha avanzado mucho desde los días en que una llamada telefónica o una visita eran las únicas opciones que tenía un cliente para llegar a una marca. A continuación, se relacionan algunos de los tipos de canales para atención al cliente:
             .col-10.col-md-6.col-lg-3
               figure
-                img(data-aos="fade-down-right", src="@/assets/curso/tema4/18.png", alt="Imagen de acompañamiento")
+                img(data-aos="fade-down-right", src="@/assets/curso/tema4/18.png", alt="")
     
     .row.justify-content-center.align-items-center.mb-4
       .col-xl-10
@@ -420,7 +420,7 @@
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-sm-8.col-lg-5.col-xl-4
         figure
-          img.mb-4.mb-lg-0(data-aos="fade-down-right", src="@/assets/curso/tema4/19.png", alt="Imagen de acompañamiento")
+          img.mb-4.mb-lg-0(data-aos="fade-down-right", src="@/assets/curso/tema4/19.png", alt="")
       .col-lg-7.col-xl-6
         p El autor Jan Carlzon en el libro #[strong “Momento de la verdad”] refiere una forma distinta de gestionar organizaciones, Jan Carlzon invierte la pirámide jerárquica que tradicionalmente establecen las organizaciones y en la cual los directivos y ejecutivos ocupan la cima y quienes tenían contacto directo con los clientes ocupan la base piramidal. Debido a los cambios y crecimiento de los mercados y al incremento de la competencia es primordial que las organizaciones se concentren en el cliente y no en el producto, de esta manera pueden diseñar productos dirigidos a satisfacer las necesidades de los clientes, una empresa u organización orientada al cliente, genera mayores oportunidades para fidelizar al cliente y permite la generación de ingresos para la sostenibilidad y permanencia en el mercado. (Carlzon, 1996).
 
@@ -432,7 +432,7 @@
               p.mb-0 Los momentos de verdad en sí, no generan una valoración positiva o negativa, lo que genera esta valoración es el manejo que se le dé al acercamiento con el cliente, y que convierta dicho encuentro en una experiencia positiva, la organización debe anticiparse a la identificación y a generación de posibles momentos de verdad, y dar el manejo logrando experiencias positivas al cliente.
             .d-none.d-lg-block.col-lg-2
               figure
-              img(data-aos="fade-down-right", src="@/assets/curso/tema4/20.png", alt="Imagen de acompañamiento")
+              img(data-aos="fade-down-right", src="@/assets/curso/tema4/20.png", alt="")
 
 
         p.mb-0 Reflexionemos sobre la siguiente situación:
@@ -446,7 +446,7 @@
       .row.justify-content-center
         .col-12.col-lg-5
           figure.justify-center
-            img.img420(src='@/assets/curso/tema4/t4-40.svg', alt='Texto que describa la imagen')
+            img.img420(src='@/assets/curso/tema4/t4-40.svg', alt='')
         .col-12.col-lg-6.p-5
           h5 ¿Cree usted que Juan obtuvo momentos de verdad? 
           p El desafío al que se enfrentan las organizaciones en lo que respecta a los momentos de la verdad es identificar todos los posibles puntos de contacto con el cliente y optimizar cada uno de ellos, ya sea una experiencia recurrente, como el envío de un extracto de facturación, o una comunicación única con un representante de ventas por teléfono.

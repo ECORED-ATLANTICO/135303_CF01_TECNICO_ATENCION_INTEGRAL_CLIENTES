@@ -10,7 +10,7 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-up")
       .col-12.col-md-6.col-lg-3
         figure
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema1/1.png', alt='Imagen ilustrativa')
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema1/1.png', alt='')
 
       .col-lg-7
         p La información es un tema de alto interés en el contexto empresarial, ya que es la base para tomar decisiones. Sin embargo, se debe mencionar primero el concepto de “datos” porque estos son los que posibilitan la existencia de la información.
@@ -43,7 +43,7 @@
 
       .d-none.d-xl-block.col-xl-4
         figure
-          img(src='@/assets/curso/tema1/2.png', alt='Imagen ilustrativa')
+          img(src='@/assets/curso/tema1/2.png', alt='')
 
     .row.justify-content-center.align-items-center(data-aos="fade-up").mb-4.mb-lg-5
       .col-lg-10
@@ -81,7 +81,7 @@
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
             figure.justify-center
-              img.img140(src='@/assets/curso/tema1/t1-3.svg', alt='Texto que describa la imagen')
+              img.img140(src='@/assets/curso/tema1/t1-3.svg', alt='')
           .col-12.col-lg-9    
             h4 Información confidencial
             p.mb-0 Corresponde a aquella información que, dado su nivel de seguridad, peligrosidad o exclusividad, solo puede ser consultada por ciertas personas con accesos específicos al repositorio donde se encuentra alojada.
@@ -89,7 +89,7 @@
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
             figure.justify-center
-              img.img140(src='@/assets/curso/tema1/t1-4.svg', alt='Texto que describa la imagen')
+              img.img140(src='@/assets/curso/tema1/t1-4.svg', alt='')
           .col-12.col-lg-9    
             h4 Información pública
             p.mb-0 Es la información que está publicada para que sea consultada y utilizada por quién considere le puede ser de utilidad.
@@ -97,7 +97,7 @@
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
             figure.justify-center
-              img.img140(src='@/assets/curso/tema1/t1-5.svg', alt='Texto que describa la imagen')
+              img.img140(src='@/assets/curso/tema1/t1-5.svg', alt='')
           .col-12.col-lg-9    
             h4 Información personal
             p.mb-0 Es la información que está asociada y es de propiedad de cada individuo. En este sentido, es responsabilidad de la persona decidir con quién se compartirá y definir con qué fines se podrá utilizar.
@@ -105,7 +105,7 @@
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
             figure.justify-center
-              img.img140(src='@/assets/curso/tema1/t1-6.svg', alt='Texto que describa la imagen')
+              img.img140(src='@/assets/curso/tema1/t1-6.svg', alt='')
           .col-12.col-lg-9    
             h4 Información externa
             p.mb-0 Es un tipo de información que ha sido creada para ser divulgada y consultada por personas / entes por fuera de la organización/entidad que la produjo. No obstante, quién construye la información define cuál debe ser su uso.
@@ -113,18 +113,18 @@
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
             figure.justify-center
-              img.img140(src='@/assets/curso/tema1/t1-7.svg', alt='Texto que describa la imagen')
+              img.img140(src='@/assets/curso/tema1/t1-7.svg', alt='')
           .col-12.col-lg-9    
             h4 Información interna
             p.mb-0 Es aquella que es utilizada por un grupo específico de personas, usualmente pertenecientes a una misma empresa. Se caracteriza porque suele ser de interés solo por parte de un determinado conjunto de personas.
     
     .row
       .col-12.col-lg-6.bgr_4.p-4.p-lg-5(data-aos="fade-right")
-        p La mala aplicación de los tipos de información puede llevar a las empresas a la desinformación a nivel digital; conocida como <em>fake news</em> (noticias falsas), son un riesgo latente para las organizaciones que generan y consumen información de forma constante.
+        p La mala aplicación de los tipos de información puede llevar a las empresas a la desinformación a nivel digital; conocidas como <em>fake news</em> (noticias falsas), son un riesgo latente para las organizaciones que generan y consumen información de forma constante.
         p Muchas empresas implementan políticas de buenas prácticas de sistemas de gestión. Incluso, procesos de gestión documental para que la información que se origina en la empresa sea producida, usada y custodiada (guardada) bajo parámetros de calidad y confiabilidad.
       .col-12.col-lg-6.bgr_1(data-aos="fade-left")
         figure
-          img.d-flex.d-lg-none.opacity-0(src='@/assets/curso/tema1/t1-8.png', alt='Texto que describa la imagen')
+          img.d-flex.d-lg-none.opacity-0(src='@/assets/curso/tema1/t1-8.png', alt='')
      
  
 </template>

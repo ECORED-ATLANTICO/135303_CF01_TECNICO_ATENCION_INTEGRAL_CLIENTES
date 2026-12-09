@@ -12,7 +12,7 @@
         figure.justify-center
           img.mb-4.mb-lg-0(src='@/assets/curso/tema3/t3-1.png', alt='')
       .col-12.col-lg-8(data-aos="fade-left")
-        p La inclusión es un término mucho más amplio de lo que se piensa, es un concepto que si bien tuvo sus inicios en la perspectiva social ahora permea también el contexto empresarial. Inclusión significa la capacidad de poder derribar barreras, de que todos tengan igualdad de derechos, dar accesibilidad y no ser excluyentes, en últimas la inclusión es un asunto de todos. Lastimosamente, a veces se ve permeada negativamente por diversas barreras, ya que los prejuicios sociales hacen que se jerarquicen las relaciones entre las personas de acuerdo con roles y estereotipos.
+        p La inclusión es un término mucho más amplio de lo que se piensa; es un concepto que si bien, tuvo sus inicios en la perspectiva social, ahora permea también el contexto empresarial. Inclusión significa la capacidad de poder derribar barreras, de que todos tengan igualdad de derechos, dar accesibilidad y no ser excluyentes; en últimas, la inclusión es un asunto de todos. Lastimosamente, a veces se ve permeada negativamente por diversas barreras, ya que los prejuicios sociales hacen que se jerarquicen las relaciones entre las personas de acuerdo con roles y estereotipos.
         p Para mayor entendimiento, a continuación se presentan los tipos de inclusión que suelen abordarse con mayor frecuencia en los estudios sociales y económicos.
     
     .fullwidth-bg.fullwidth-bg--2
@@ -20,7 +20,6 @@
       .p-4.py-md-5(titulo="Inclusión familiar")
         .row.justify-content-center.align-items-center
           .col-12.col-md-9.col-lg-7
-            h4 Inclusión familiar
             p Que cada miembro se sienta parte activa de la familia, compartir las obligaciones del hogar entre todos teniendo en cuenta la edad y estado físico-emocional, valorar lo que cada uno aporta y no crear prejuicios asociados al género, son las definiciones más cercanas a lo que representa la inclusión familiar. De hecho, es interesante, porque algunos estudiosos del tema han planteado que la familia es el eje central de la inclusión.
           .col-6.col-md-3.col-lg-2
             figure
@@ -28,32 +27,28 @@
       .p-4.py-md-5(titulo="Inclusión social")
         .row.justify-content-center.align-items-center
           .col-12.col-md-9.col-lg-7
-            h4 Inclusión social
-            p La CEPAL (2018) define la inclusión social como “el aseguramiento de que todas las personas puedan ejercer sus derechos y garantías, aprovechando sus habilidades y beneficiándose de las oportunidades que se encuentran en su entorno”. En este sentido, no basta con asociar este término solo a los derechos, ya que incluye adicionalmente la posibilidad que las personas puedan tener participación activa en diferentes escenarios.
+            p La CEPAL (2018) define la inclusión social como “el aseguramiento de que todas las personas puedan ejercer sus derechos y garantías, aprovechando sus habilidades y beneficiándose de las oportunidades que se encuentran en su entorno”. En este sentido, no basta con asociar este término solo a los derechos, ya que incluye adicionalmente la posibilidad de que las personas puedan tener participación activa en diferentes escenarios.
           .col-6.col-md-3.col-lg-2
             figure
               img(src='@/assets/curso/tema3/t3-3.svg', alt='')
       .p-4.py-md-5(titulo="Inclusión laboral")
         .row.justify-content-center.align-items-center
           .col-12.col-md-9.col-lg-7
-            h4 Inclusión laboral
-            p Este tipo de inclusión se da desde el momento en que la empresa está realizando sus procesos de selección hasta que los empleados están trabajando en ella. En el primer escenario, consiste en abrir las posibilidades de contratación a todas las personas sin ningún tipo de discriminación garantizando una remuneración justa, en un segundo escenario con los empleados activos, la inclusión consiste en generar espacios que promuevan el desarrollo de los colaboradores de una organización.
+            p Este tipo de inclusión se da desde el momento en que la empresa está realizando sus procesos de selección hasta que los empleados están trabajando en ella. En el primer escenario, consiste en abrir las posibilidades de contratación a todas las personas sin ningún tipo de discriminación, garantizando una remuneración justa; en un segundo escenario, con los empleados activos, la inclusión consiste en generar espacios que promuevan el desarrollo de los colaboradores de una organización.
           .col-6.col-md-3.col-lg-2
             figure
               img(src='@/assets/curso/tema3/t3-4.svg', alt='')
       .p-4.py-md-5(titulo="Inclusión educativa")
         .row.justify-content-center.align-items-center
           .col-12.col-md-9.col-lg-7
-            h4 Inclusión educativa
-            p Consiste en garantizar a los estudiantes el derecho a la educación en igualdad de condiciones bajo criterios de calidad, también es reconocer la diversidad y permitir que cualquier estudiante, independiente de sus características personales o culturales, sea acogido por la institución educativa. La Unesco (2020, p. 8) en su resumen del informe de seguimiento de la educación en el mundo, define la inclusión en la educación como “velar por que cada educando se sienta valorado y respetado, y pueda disfrutar de un claro sentido de pertenencia”.
+            p Consiste en garantizar a los estudiantes el derecho a la educación en igualdad de condiciones bajo criterios de calidad; también es reconocer la diversidad y permitir que cualquier estudiante, independiente de sus características personales o culturales, sea acogido por la institución educativa. La Unesco (2020, p. 8), en su resumen del informe de seguimiento de la educación en el mundo, define la inclusión en la educación como “velar por que cada educando se sienta valorado y respetado, y pueda disfrutar de un claro sentido de pertenencia”.
           .col-6.col-md-3.col-lg-2
             figure
               img(src='@/assets/curso/tema3/t3-5.svg', alt='')
       .p-4.py-md-5(titulo="Inclusión empresarial")
         .row.justify-content-center.align-items-center
           .col-12.col-md-9.col-lg-7
-            h4 Inclusión empresarial
-            p Hace alusión a que las empresas dispongan de los canales y medios para que todos sus grupos de interés (propietarios, accionistas, colaboradores, proveedores, distribuidores), incluidos por supuesto los clientes puedan acceder a la empresa de una forma amigable y sencilla.
+            p Hace alusión a que las empresas dispongan de los canales y medios para que todos sus grupos de interés (propietarios, accionistas, colaboradores, proveedores, distribuidores), incluidos, por supuesto, los clientes, puedan acceder a la empresa de una forma amigable y sencilla.
           .col-6.col-md-3.col-lg-2
             figure
               img(src='@/assets/curso/tema3/t3-6.svg', alt='')
@@ -70,7 +65,7 @@
           .bloque-texto-f__comillas
             i.fas.fa-quote-left
             i.fas.fa-quote-right
-          h4.text-regular.bloque-texto-f__texto Una deficiencia física, mental o sensorial, ya sea de naturaleza permanente o temporal, que limita la capacidad de ejercer una o más actividades esenciales de la vida diaria, que puede ser causada o agravada por el entorno económico y social, (CIPETFDPD, 2002, p. 2).
+          h4.text-regular.bloque-texto-f__texto Una deficiencia física, mental o sensorial, ya sea de naturaleza permanente o temporal, que limita la capacidad de ejercer una o más actividades esenciales de la vida diaria, que puede ser causada o agravada por el entorno económico y social (CIPETFDPD, 2002, p. 2).
       .col-10.col-md-6.col-lg-3
         figure
           img(src='@/assets/curso/tema3/1.png', alt='')
@@ -80,24 +75,24 @@
         img.d-none.d-lg-flex(src="@/assets/curso/curves.svg", style="max-width: 90px").mx-auto
       .col-lg
         p Esto quiere decir que, en línea con lo visto previamente, de alguna manera se podría afirmar que la inclusión es el concepto general y la discapacidad es una especificación técnica y bastante importante que surge dentro de la inclusión.
-        p.mb-0 La discapacidad es un tema tan relevante dentro de la inclusión, que vale la pena mirarlo con más detalle. En el informe Mundial de la Discapacidad de la OMS y el Banco Mundial, se mencionan algunas cifras que ponen de manifiesto la importancia de la discapacidad, a continuación, se mencionan como contexto algunas consideraciones:
+        p.mb-0 La discapacidad es un tema tan relevante dentro de la inclusión que vale la pena mirarlo con más detalle. En el Informe Mundial sobre la Discapacidad de la OMS y el Banco Mundial, se mencionan algunas cifras que ponen de manifiesto la importancia de la discapacidad; a continuación, se mencionan como contexto algunas consideraciones:
 
     .row.mb-3.mb-lg-5(data-aos="zoom-in")
       .col-12.col-lg-4.mb-3.mb-lg-0
         .bgr_5.h-100.p-4
           figure.justify-center.mb-4  
-            img.img70.himg70(src='@/assets/curso/tema3/t3-12.svg' alt='AvatarTop')
-          p.p-3.text-center.mb-0 Se estima que más de mil millones de personas viven con discapacidad, o sea, alrededor de 15 % de la población mundial.
+            img.img70.himg70(src='@/assets/curso/tema3/t3-12.svg' alt='')
+          p.p-3.text-center.mb-0 Se estima que más de mil millones de personas viven con discapacidad, o sea, alrededor del 15 % de la población mundial.
       .col-12.col-lg-4.mb-3.mb-lg-0
         .bgr_6.h-100.p-4
           figure.justify-center.mb-4  
-            img.img70.himg70(src='@/assets/curso/tema3/t3-13.svg' alt='AvatarTop')
+            img.img70.himg70(src='@/assets/curso/tema3/t3-13.svg' alt='')
           p.p-3.text-center.mb-0 En promedio, las personas con discapacidad y familias con miembros con discapacidad tienen mayores tasas de privaciones.
       .col-12.col-lg-4
         .bgr_7.h-100.p-4
           figure.justify-center.mb-4
-            img.img70.himg70(src='@/assets/curso/tema3/t3-14.svg' alt='AvatarTop')
-          p.p-3.text-center.mb-0 El número de personas con discapacidad está creciendo como resultado del envejecimiento de la población y al incremento global de los problemas crónicos de salud. 
+            img.img70.himg70(src='@/assets/curso/tema3/t3-14.svg' alt='')
+          p.p-3.text-center.mb-0 El número de personas con discapacidad está creciendo como resultado del envejecimiento de la población y del incremento global de los problemas crónicos de salud. 
       
     
     p.mb-4 También, lastimosamente, como confirma la fundación con trabajo (López MJ, 2021), se han tejido algunos mitos respecto al tema de discapacidad, por ejemplo:
@@ -105,10 +100,10 @@
     .row.align-items-center.justify-content-center.mb-4
       .col-10.col-md-6.col-lg-3
         figure
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema3/2.png', alt='Imagen decorativa')
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema3/2.png', alt='')
       .col-lg-9
         .p-4.rounded-4.bgr_4.mb-3
-          p Se considera que las personas con discapacidad tienen un bajo rendimiento laboral: esto no es cierto, cuando las personas con discapacidad son asignadas a la realización de actividades de acuerdo con sus destrezas, consideración que aplica para cualquier colaborador de una empresa, la productividad siempre estará asociada a la correspondencia entre la asignación realizada y las competencias.
+          p Se considera que las personas con discapacidad tienen un bajo rendimiento laboral: esto no es cierto; cuando las personas con discapacidad son asignadas a la realización de actividades de acuerdo con sus destrezas, consideración que aplica para cualquier colaborador de una empresa, la productividad siempre estará asociada a la correspondencia entre la asignación realizada y las competencias.
         p Los empresarios en ocasiones consideran que se deben realizar altas inversiones para adaptar la empresa a personas con discapacidad: este punto dejó de perder vigencia por dos razones: 
         ul.lista-ul--color
           li.d-flex 
@@ -121,10 +116,10 @@
     .p-4.rounded-4.bgr_7.mb-5
       .row.justify-content-center.align-items-center
         .col-lg-10
-          p.mb-lg-0 Las personas con discapacidad faltan mucho debido a que se enferman reiteradamente: no hay estudios que demuestran que esto es cierto, las enfermedades pueden llegar a cualquier colaborador, por lo que este aspecto está más en el imaginario que en estudios científicos o médicos.
+          p.mb-lg-0 Las personas con discapacidad faltan mucho debido a que se enferman reiteradamente: no hay estudios que demuestren que esto es cierto; las enfermedades pueden llegar a cualquier colaborador, por lo que este aspecto está más en el imaginario que en estudios científicos o médicos.
         .col-6.col-lg-1
           figure
-          img(src='@/assets/curso/tema3/3.svg', alt='Imagen decorativa')
+          img(src='@/assets/curso/tema3/3.svg', alt='')
 
     p.mb-6 Es relevante entender que existen diferentes tipologías de discapacidad. A continuación, se detallan los tipos de discapacidad que más participación tienen dentro de la población.
 
@@ -138,14 +133,14 @@
               p Este tipo de discapacidad se manifiesta en la persona por la pérdida total o parcial del sentido de la vista. Existen diferentes grados de pérdida de la vista, por lo que también en este grupo de personas se encuentran diferencias.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema3/4.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/4.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Personas con discapacidad auditiva (sordos)
-              p Las consecuencias de la sordera (término que engloba cualquier tipo de pérdida auditiva) variarán de una persona a otra dependiendo no solo del grado, edad de adquisición y tipo de sordera, sino de otros factores contextuales que imprimen características diferenciales tales como los núcleos familiares y de escolaridad en donde se construyan sus procesos de identidad, sentido de pertenencia y adquisición de la primera lengua; los cuales no dependen únicamente de las limitaciones biológicas sino de los complejos procesos de relaciones sociales y culturales, de resistencias y acomodaciones que enmarcan las vidas de las personas sordas. 
+              p Las consecuencias de la sordera (término que engloba cualquier tipo de pérdida auditiva) variarán de una persona a otra dependiendo no solo del grado, edad de adquisición y tipo de sordera, sino de otros factores contextuales que imprimen características diferenciales, tales como los núcleos familiares y de escolaridad en donde se construyan sus procesos de identidad, sentido de pertenencia y adquisición de la primera lengua; los cuales no dependen únicamente de las limitaciones biológicas, sino de los complejos procesos de relaciones sociales y culturales, de resistencias y acomodaciones que enmarcan las vidas de las personas sordas. 
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema3/5.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/5.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Personas con movilidad reducida
@@ -153,21 +148,21 @@
               p Se incluyen, además, las personas que tienen limitaciones para desplazarse y que no cuentan con ningún tipo de ayuda, así como a las personas que cojean para caminar y aquellas personas que presentan deficiencias en el movimiento de sus manos y brazos, o carecen de uno de estos miembros, se incluyen dentro de este tipo de discapacidad.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema3/6.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/6.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Personas con discapacidad intelectual o mental
               p Hace relación a personas que tuvieron un desarrollo mental incompleto o detenido, lo cual impacta negativamente la realización de sus actividades cotidianas. En general las personas con discapacidad intelectual, aunque de forma más lenta, pueden llegar a alcanzar completa autonomía para el cuidado personal, en actividades de la vida diaria del hogar, en el manejo de la comunidad y sus servicios y en el desarrollo de una ocupación productiva de su interés.
             .col-10.col-lg-5
               figure
-                img(src='@/assets/curso/tema3/7.png', alt='Imagen de acompañamiento')
+                img(src='@/assets/curso/tema3/7.png', alt='')
 
     .fullwidth-bg.fullwidth-bg--2
     .bg_grad-09
       .row.justify-center
         .col-12.col-sm-8.col-lg-4(data-aos="fade-right")
           figure
-            img(src='@/assets/curso/tema3/t3-22.svg' alt='AvatarTop')
+            img(src='@/assets/curso/tema3/t3-22.svg' alt='')
         .col-12.col-lg-6.align-items-center(data-aos="fade-left")
           div.p-5
             h3 Protocolos de atención a personas con discapacidad

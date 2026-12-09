@@ -17,7 +17,7 @@
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-10.col-md-6.col-lg-3
         figure
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema5/1.png', alt='Imagen ilustrativa')      
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema5/1.png', alt='')      
       .col-lg-7
         p La seguridad y salud en el trabajo (SST), según la ley 1562 de 2012, se define como la disciplina que se ocupa de la prevención de lesiones y enfermedades generadas por las circunstancias de trabajo, y de la protección y promoción de la salud de los trabajadores.
         p.mb-0 Su objetivo es mejorar las condiciones y el entorno de medio ambiente laboral, así como la salud laboral, que implica la promoción y el mantenimiento del bienestar físico, mental y social de los trabajadores en todas las ocupaciones.
@@ -29,7 +29,7 @@
           .row.justify-content-center.align-items-center.bgr
             .col-10.col-md-8.col-lg-4(data-aos="fade-right")
               figure
-                img.mb-4.mb-lg-5(src='@/assets/curso/tema5/t5-1.svg', alt='Texto que describa la imagen')
+                img.mb-4.mb-lg-5(src='@/assets/curso/tema5/t5-1.svg', alt='')
             .col-12.col-lg-7(data-aos="fade-left")
               h3 Sistema de Gestión de la Seguridad y Salud en el Trabajo SG-SST 
               p.mb-0 Este Sistema consiste en el desarrollo de un proceso lógico y por etapas, basado en la mejora continua y que incluye la política, la organización, la planificación, la aplicación, la evaluación, la auditoría y las acciones de mejora con el objetivo de anticipar, reconocer, evaluar y controlar los riesgos que puedan afectar la seguridad y salud en el trabajo.
@@ -60,7 +60,7 @@
     .row.justify-content-center.align-items-center.mb-5
       .col-10.col-md-6.col-lg-2
         figure
-          img.mb-4.mb-lg-0(src='@/assets/curso/tema5/2.png', alt='Texto que describa la imagen')
+          img.mb-4.mb-lg-0(src='@/assets/curso/tema5/2.png', alt='')
       .col-lg-8
         p.mb-0 Los componentes de los factores de riesgos de trabajo son condiciones, propiedades o exposiciones que generen cualquier mal o afectación a la salud del trabajador. Se necesita detectar qué tipo de peligro (físicos, químicos, biológicos, ergonómicos, psicosociales o ambientales) se registra en las compañías, para que se evite la ocurrencia de accidentes, incidentes y enfermedades laborales. La resolución 2646 de 2008, busca mantener y conservar la salud física de los colaboradores, prevenir accidentes y situaciones que puedan poner en riesgo al trabajador.
 
@@ -121,12 +121,12 @@
         p.mb-4.mb-lg-0 El trabajo preliminar imprescindible para la evaluación de peligros es decidir los procesos y la lista de ocupaciones o situaciones de la operación para juntar la información elemental, incluyendo tareas rutinarias y no rutinarias, ejemplificando de mantenimiento.
       .col-10.col-sm-6.col-lg-4.col-xl-3.mb-3.mb-lg-0.order.order-lg-1(data-aos="fade-right")
         figure.justify-center
-          img(src='@/assets/curso/tema5/t5-3.png', alt='Texto que describa la imagen', data-aos="fade-left")
+          img(src='@/assets/curso/tema5/t5-3.png', alt='', data-aos="fade-left")
  
     .bgr.overflow-hidden.mb-5
       .row.align-items-center.bgr_15
         .col-lg-5
-          img.d-none.d-xxl-block(src="@/assets/curso/tema5/3.png", alt="texto alternativo", data-aos="fade-left")
+          img.d-none.d-xxl-block(src="@/assets/curso/tema5/3.png", alt="", data-aos="fade-left")
         .col-lg-6
           .p-4
             p La valoración de los peligros es la base para la administración proactiva de Seguridad y Salud en el Trabajo, dirigida por la alta dirección como parte de la administración integral del peligro, con la colaboración y compromiso de todos los niveles de la organización.
@@ -138,7 +138,7 @@
         p.mb-4.mb-lg-0 La matriz de identificación de riesgos y evaluación de peligros la establece el empresario de acuerdo con las ocupaciones hechas y sus características.
       .col-10.col-lg-3.col-xl-2
         figure
-        img(src='@/assets/curso/tema5/4.png', alt='Texto que describa la imagen', data-aos="fade-left")
+        img(src='@/assets/curso/tema5/4.png', alt='', data-aos="fade-left")
 
     .row.justify-content-center.align-items-center.z-2.mb-5
       .col
