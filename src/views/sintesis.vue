@@ -7,7 +7,7 @@
         figure
           img.mb-4.mb-lg-0(data-aos="fade-down-right", src="@/assets/curso/img-sintesis.png", alt="")
       .col-lg-9
-        p.mb-0 Con el estudio del presente componente de formación se apropia conocimientos con el reconocimiento del cliente donde se identifican los aspectos más relevantes para la atención en los temas de clasificación, tipología, inclusión, normativa, servicio al cliente y seguridad y salud en el trabajo. En esencia comprender al cliente en lo que requieren, que los motiva, que necesitan, como identificar sus necesidades y lo que les molesta para crear una fidelización al servicio o producto que se ofrezca.
+        p.mb-0 Con el estudio del presente componente de formación se apropia conocimientos con el reconocimiento del cliente, donde se identifican los aspectos más relevantes para la atención en los temas de clasificación, tipología, inclusión, normativa, servicio al cliente y seguridad y salud en el trabajo. En esencia, comprender al cliente en lo que requieren, qué los motiva, qué necesitan, cómo identificar sus necesidades y lo que les molesta para crear una fidelización al servicio o producto que se ofrezca.
     
     .row.justify-content-center
       .col-12

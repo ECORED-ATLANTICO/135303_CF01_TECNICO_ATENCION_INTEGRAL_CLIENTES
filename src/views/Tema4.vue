@@ -12,12 +12,12 @@
         figure.justify-center
           img.mb-4.mb-lg-0(src='@/assets/curso/tema4/t4-1.png', alt='')
       .col-12.col-lg-8(data-aos="fade-left")
-        p Lograr una buena comunicación con el cliente es construir una buena relación con él, dicha comunicación debe ser fluida, pero ante todo muy clara y asertiva, se debe concebir que principalmente esta relación es humana: entre dos personas que tienen unas expectativas que se deben escuchar y respetar, lograr esto redunda en una buena prestación del servicio al cliente.
+        p Lograr una buena comunicación con el cliente es construir una buena relación con él; dicha comunicación debe ser fluida, pero ante todo muy clara y asertiva. Se debe concebir que principalmente esta relación es humana: entre dos personas que tienen unas expectativas que se deben escuchar y respetar; lograr esto redunda en una buena prestación del servicio al cliente.
         .row.align-items-center
           .col-lg-auto.d-none.d-xl-block
             img(src="@/assets/curso/tema4/waves.svg", style="max-width: 90px").mx-auto
           .col-lg
-            p.mb-0 Actualmente, la estrategia de servicio demanda especial atención en las organizaciones, la competencia permite que los clientes exigen cada vez mayor y mejor atención, en disponer de un producto o un servicio para comercializar por sí solo no es garantía de éxito o de participación en el mercado, por ello cuando los clientes manifiestan que un producto es de su agrado, la empresa debe valorar el proceso de servicio y atención que utilizó para con este cliente, fortalecerlo, aplicarlo con los demás clientes y lograr brindar la misma experiencia positiva con clientes futuros, esto se enmarca como el contexto de relación entre las partes, permite fidelizar clientes.
+            p.mb-0 Actualmente, la estrategia de servicio demanda especial atención en las organizaciones; la competencia permite que los clientes exijan cada vez mayor y mejor atención. El disponer de un producto o un servicio para comercializar por sí solo no es garantía de éxito o de participación en el mercado; por ello, cuando los clientes manifiestan que un producto es de su agrado, la empresa debe valorar el proceso de servicio y atención que utilizó con este cliente, fortalecerlo, aplicarlo con los demás clientes y lograr brindar la misma experiencia positiva con clientes futuros. Esto se enmarca como el contexto de relación entre las partes, permite fidelizar clientes.
 
     p.mb-5 Para prestar un adecuado proceso de servicio en atención al cliente, las empresas deben trabajar en:
 
@@ -62,7 +62,7 @@
     .fullwidth-bg.fullwidth-bg--3
     .row.justify-content-center.align-items-center.z-2
       .col-lg-8
-        p El servicio al cliente es la interacción entre el comprador de un producto y la empresa que lo vende. Un buen servicio de atención al cliente es fundamental para el éxito de la empresa, ya que garantiza la fidelidad a la marca de un cliente a otro. Las innovaciones recientes se han centrado en la automatización de los sistemas de atención al cliente, pero el elemento humano es, en algunos casos, indispensable. La política de inclusión en el servicio al cliente crea un ambiente diverso ofreciendo mayores oportunidades a sus colaboradores y genera oportunidades de mejorar la vida laboral.
+        p El servicio al cliente es la interacción entre el comprador de un producto y la empresa que lo vende. Un buen servicio de atención al cliente es fundamental para el éxito de la empresa, ya que garantiza la fidelidad a la marca de un cliente a otro. Las innovaciones recientes se han centrado en la automatización de los sistemas de atención al cliente, pero el elemento humano es, en algunos casos, indispensable. La política de inclusión en el servicio al cliente crea un ambiente diverso, ofreciendo mayores oportunidades a sus colaboradores y generando oportunidades de mejorar la vida laboral.
       .col-10.col-md-6.col-lg-2
         figure
           img(data-aos="fade-down-right", src="@/assets/curso/tema4/2.png", alt="")
@@ -70,7 +70,7 @@
     separador
 
     .row.justify-content-center
-      .col-xl-10
+      .col
         #t_4_1.titulo-segundo.color-acento-contenido(data-aos="fade-right")
           h2 4.1 Prestación del servicio al cliente
 
@@ -81,11 +81,11 @@
             :style="{'background-image': `url(${require('@/assets/curso/tema4/t4-3.png')})`}"
           )
           .bloque-texto-g__texto.p-4
-            p El servicio al cliente está relacionado con todos y cada uno de los procesos implementados durante la prestación de un servicio o la comercialización de un producto, se denomina también servicio de atención al cliente, es un instrumento del #[em marketing] que se encarga de generar contacto con los clientes, implementando el uso de diferentes canales que permiten generar relación con el cliente antes, durante y después de la compra o la prestación del servicio. 
+            p El servicio al cliente está relacionado con todos y cada uno de los procesos implementados durante la prestación de un servicio o la comercialización de un producto; se denomina también servicio de atención al cliente. Es un instrumento del #[em marketing] que se encarga de generar contacto con los clientes, implementando el uso de diferentes canales que permiten generar relación con el cliente antes, durante y después de la compra o la prestación del servicio. 
 
     .row.justify-content-center.align-items-center.mb-5
       .col-xl-10
-        p.mb-4.mb-lg-5 El servicio al cliente se enmarca como la estrategia que implementan las empresas en busca de la satisfacción del cliente, se diferencia con atención al cliente ya que esta es la acción que se aplica en el día a día de la estrategia de servicio al cliente y en esta acción los colaboradores son quienes juegan un rol de gran importancia.
+        p.mb-4.mb-lg-5 El servicio al cliente se enmarca como la estrategia que implementan las empresas en busca de la satisfacción del cliente; se diferencia con atención al cliente, ya que esta es la acción que se aplica en el día a día de la estrategia de servicio al cliente y en esta acción los colaboradores son quienes juegan un rol de gran importancia.
     
 
     .row.justify-content-center.align-items-center.z-2.mb-5
@@ -93,16 +93,16 @@
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 4.
           span Prestación servicio al cliente
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/4-mob.svg", alt="En la figura se detalla como es el proceso de atención al cliente, comercialización de productos y ventas de servicios.")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/4.svg", alt="En la figura se detalla como es el proceso de atención al cliente, comercialización de productos y ventas de servicios.")
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/4-mob.svg", alt="En la figura se detalla cómo es el proceso de atención al cliente, comercialización de productos y ventas de servicios.")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/4.svg", alt="En la figura se detalla cómo es el proceso de atención al cliente, comercialización de productos y ventas de servicios.")
 
-    p.mb-5 En la cotidianidad se tienden a confundir los conceptos y consideramos que en las organizaciones el tema de servicio al cliente y atención al cliente es únicamente responsabilidad de los colaboradores de dicha área, pero esto es un gran error, consideremos la siguiente situación:
+    p.mb-5 En la cotidianidad se tienden a confundir los conceptos y consideramos que en las organizaciones el tema de servicio al cliente y atención al cliente es únicamente responsabilidad de los colaboradores de dicha área, pero esto es un gran error. Consideremos la siguiente situación:
 
     .tarjeta.bgr_17.p-4.mb-5
       LineaTiempoC.color-acento-botones(text-small)
         div(titulo="1")
           figure.p-4
-            img(src='@/assets/curso/tema4/t4-8.svg', alt='Eloisa: visita una tienda de ropa, busca un traje de fiesta para un evento familiar, que será en 15 días.Fue atendida por Ross quien la asesoró en la prenda realizó el proceso de venta.')
+            img(src='@/assets/curso/tema4/t4-8.svg', alt='Eloisa visita una tienda de ropa, busca un traje de fiesta para un evento familiar, que será en 15 días.Fue atendida por Ross quien la asesoró en la prenda realizó el proceso de venta.')
         div(titulo="2")
           figure.p-4
             img(src='@/assets/curso/tema4/t4-9.svg', alt='Eloisa: necesito la entrega en 15 días... Rosa: por su puesto, es parte de nuestro servicio.')
@@ -124,7 +124,7 @@
         .col-12.col-lg-7.col-xl-7.align-items-center
           div.p-5
             h5 ¿El contexto que se presenta es falla de atención al cliente o una falla de servicio al cliente?
-            p.mb-0 Estamos frente a un contexto de falla de servicio al cliente, ya que la atención al cliente que prestó Ross fue el adecuado y dio cumplimiento al protocolo establecido para ello. Ahora hablar de servicio al cliente con calidad involucra el servicio y la atención, ya que para ofrecer una excelente atención es preciso de quienes tienen contacto con el cliente, deben tener habilidades de empatía, asertividad y comunicación, así como tener una mirada integral de la organización y específicamente del servicio.
+            p.mb-0 Estamos frente a un contexto de falla de servicio al cliente, ya que la atención al cliente que prestó Ross fue la adecuada y dio cumplimiento al protocolo establecido para ello. Ahora, hablar de servicio al cliente con calidad involucra el servicio y la atención, ya que para ofrecer una excelente atención es preciso que quienes tienen contacto con el cliente deben tener habilidades de empatía, asertividad y comunicación, así como tener una mirada integral de la organización y específicamente del servicio.
 
 
     .row.justify-content-center.align-items-center.z-2.mb-5
@@ -138,8 +138,8 @@
     .fullwidth-bg.fullwidth-bg--3
     .row.z-2
       .col-12
-        p.mb-3 Existe un documento llamado <b>protocolos del servicio</b> donde las organizaciones tienen establecidos la prestación del servicio al cliente, en él se registran las actuaciones de los empleados o colaboradores en lo referente al proceso de atención o comercialización.
-        p.mb-3 Los protocolos son las guías u orientaciones que describen detalladamente el proceso o la forma en que un colaborador debe actuar con el cliente al momento de realizar contacto, dicho protocolo se enmarca por los criterios y la visión de la organización respecto al buen servicio al cliente. 
+        p.mb-3 Existe un documento llamado <b>Protocolos del servicio</b>, donde las organizaciones tienen establecida la prestación del servicio al cliente; en él se registran las actuaciones de los empleados o colaboradores en lo referente al proceso de atención o comercialización.
+        p.mb-3 Los protocolos son las guías u orientaciones que describen detalladamente el proceso o la forma en que un colaborador debe actuar con el cliente al momento de realizar contacto, dicho protocolo se enmarca en los criterios y la visión de la organización respecto al buen servicio al cliente. 
         p.mb-5 Un #[strong protocolo de servicio al cliente] contiene información como:
 
     .row.justify-content-center.align-items-center.z-2.mb-5
@@ -193,7 +193,7 @@
             :style="{'background-image': `url(${require('@/assets/curso/tema4/9.png')})`}"
           )
           .bloque-texto-g__texto.p-4
-            p Los protocolos de atención telefónica son las orientaciones o reglas que se deben seguir para atender una llamada, la etiqueta telefónica permite disponer de las orientaciones adecuadas para atender de forma más amable y oportuna las llamadas, así como lograr más eficacia al momento de realizar comunicaciones con los clientes, este protocolo también garantiza que al tener contacto con el cliente desde cualquier área o dependencia de la organización, este va a ser atendido y orientado de la misma manera.
+            p Los protocolos de atención telefónica son las orientaciones o reglas que se deben seguir para atender una llamada; la etiqueta telefónica permite disponer de las orientaciones adecuadas para atender de forma más amable y oportuna las llamadas, así como lograr más eficacia al momento de realizar comunicaciones con los clientes. Este protocolo también garantiza que, al tener contacto con el cliente desde cualquier área o dependencia de la organización, este va a ser atendido y orientado de la misma manera.
 
     .row.justify-content-center.mb-4.mb-lg-5
       .col-xl-10
@@ -219,25 +219,25 @@
             p Siempre se debe tratar al cliente de usted.
           li.d-flex 
             i.fas.fa-check
-            p Si se pone al cliente a esperar en la línea, se le debe informar cuanto tiempo promedio debe esperar.
+            p Si se pone al cliente a esperar en la línea, se le debe informar cuánto tiempo promedio debe esperar.
           li.d-flex 
             i.fas.fa-check
-            p.mb-0 Informar claramente al cliente por que se va a dejar en espera, es decir el motivo de la espera.
+            p.mb-0 Informar claramente al cliente por qué se va a dejar en espera, es decir, el motivo de la espera.
 
       .col-12.col-lg-6(data-aos="fade-left")
         ul.lista-ul--color
           li.d-flex 
             i.fas.fa-check
-            p En caso de que el cliente requiera una persona que no esté presente en la compañía ofrezca la ayuda si es posible, de lo contrario, tome nota del mensaje o transfiera la llamada a quien pueda prestar ayuda.
+            p En caso de que el cliente requiera una persona que no esté presente en la compañía, ofrezca la ayuda si es posible; de lo contrario, tome nota del mensaje o transfiera la llamada a quien pueda prestar ayuda.
           li.d-flex 
             i.fas.fa-check
             p La llamada se debe responder en un tono adecuado y con buena vocalización.
           li.d-flex 
             i.fas.fa-check
-            p Si la llamada se transfiere a otra persona, informe a quien la recibe quien llama y cuál es el motivo de la llamada.
+            p •	Si la llamada se transfiere a otra persona, informe a quién la recibe quien llama y cuál es el motivo de la llamada.
           li.d-flex 
             i.fas.fa-check
-            p Para terminar la llamada agradezca al cliente por la llamada y que espera atenderle nuevamente.
+            p •	Para terminar la llamada, agradezca al cliente por la llamada y que espera atenderle nuevamente.
           li.d-flex 
             i.fas.fa-check
             p Espere que el cliente termine la llamada y no le corte la llamada si este aún está hablando.
@@ -380,7 +380,7 @@
     separador
 
     .row.justify-content-center
-      .col-xl-10
+      .col
         #t_4_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
           h2 4.3 Canales de atención en servicio al cliente
 
@@ -389,7 +389,7 @@
         .p-4.bgr_7
           .row.justify-content-evenly.align-items-center.z-2
             .col-lg-4
-              p El servicio de atención al cliente ha avanzado mucho desde los días en que una llamada telefónica o una visita eran las únicas opciones que tenía un cliente para llegar a una marca. A continuación, se relacionan algunos de los tipos de canales para atención al cliente:
+              p En el siguiente recurso encontrará información sobre los diferentes medios de atención disponibles para atender a los clientes y que puedan canalizar sus preguntas, quejas o cualquier interacción que requieran sobre un producto o servicio.
             .col-10.col-md-6.col-lg-3
               figure
                 img(data-aos="fade-down-right", src="@/assets/curso/tema4/18.png", alt="")
@@ -413,7 +413,7 @@
     separador
 
     .row.justify-content-center
-      .col-xl-10
+      .col
         #t_4_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
           h2 4.4 Momentos de verdad
 
@@ -422,14 +422,13 @@
         figure
           img.mb-4.mb-lg-0(data-aos="fade-down-right", src="@/assets/curso/tema4/19.png", alt="")
       .col-lg-7.col-xl-6
-        p El autor Jan Carlzon en el libro #[strong “Momento de la verdad”] refiere una forma distinta de gestionar organizaciones, Jan Carlzon invierte la pirámide jerárquica que tradicionalmente establecen las organizaciones y en la cual los directivos y ejecutivos ocupan la cima y quienes tenían contacto directo con los clientes ocupan la base piramidal. Debido a los cambios y crecimiento de los mercados y al incremento de la competencia es primordial que las organizaciones se concentren en el cliente y no en el producto, de esta manera pueden diseñar productos dirigidos a satisfacer las necesidades de los clientes, una empresa u organización orientada al cliente, genera mayores oportunidades para fidelizar al cliente y permite la generación de ingresos para la sostenibilidad y permanencia en el mercado. (Carlzon, 1996).
-
+        p El autor Jan Carlzon en el libro #[strong “Momento de la verdad”] refiere una forma distinta de gestionar organizaciones; Jan Carlzon invierte la pirámide jerárquica que tradicionalmente establecen las organizaciones y en la cual los directivos y ejecutivos ocupan la cima y quienes tenían contacto directo con los clientes ocupan la base piramidal. Debido a los cambios y crecimiento de los mercados y al incremento de la competencia, es primordial que las organizaciones se concentren en el cliente y no en el producto; de esta manera pueden diseñar productos dirigidos a satisfacer las necesidades de los clientes. Una empresa u organización orientada al cliente genera mayores oportunidades para fidelizar al cliente y permite la generación de ingresos para la sostenibilidad y permanencia en el mercado. (Carlzon, 1996). 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-xl-10
         .p-4.bgr_7.mb-5
           .row.justify-content-center.align-items-center
             .col-lg-9
-              p.mb-0 Los momentos de verdad en sí, no generan una valoración positiva o negativa, lo que genera esta valoración es el manejo que se le dé al acercamiento con el cliente, y que convierta dicho encuentro en una experiencia positiva, la organización debe anticiparse a la identificación y a generación de posibles momentos de verdad, y dar el manejo logrando experiencias positivas al cliente.
+              p.mb-0 Los momentos de verdad en sí no generan una valoración positiva o negativa; lo que genera esta valoración es el manejo que se le dé al acercamiento con el cliente, y que convierta dicho encuentro en una experiencia positiva. La organización debe anticiparse a la identificación y a la generación de posibles momentos de verdad, y dar el manejo, logrando experiencias positivas al cliente.
             .d-none.d-lg-block.col-lg-2
               figure
               img(data-aos="fade-down-right", src="@/assets/curso/tema4/20.png", alt="")
@@ -448,7 +447,7 @@
           figure.justify-center
             img.img420(src='@/assets/curso/tema4/t4-40.svg', alt='')
         .col-12.col-lg-6.p-5
-          h5 ¿Cree usted que Juan obtuvo momentos de verdad? 
+          h5 ¿Cree usted que Willy obtuvo momentos de verdad? 
           p El desafío al que se enfrentan las organizaciones en lo que respecta a los momentos de la verdad es identificar todos los posibles puntos de contacto con el cliente y optimizar cada uno de ellos, ya sea una experiencia recurrente, como el envío de un extracto de facturación, o una comunicación única con un representante de ventas por teléfono.
 
     p.mb-5 Existen diferentes tipos de momentos de verdad, relacionados a continuación:

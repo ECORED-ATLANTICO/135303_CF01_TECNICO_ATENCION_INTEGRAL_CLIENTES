@@ -178,17 +178,17 @@ export default {
     {
       termino: 'Actitud',
       significado:
-        'Valoraciones favorables o desfavorables, opiniones y tendencias que sistemáticamente, presenta una persona respecto de un objeto o idea.',
+        'Valoraciones favorables o desfavorables, opiniones y tendencias que sistemáticamente presenta una persona respecto de un objeto o idea.',
     },
     {
       termino: 'Cliente',
       significado:
-        'Es el centro de la estrategia de la empresa. representa a la persona o empresa que adquiere los bienes y servicios.',
+        'Es el centro de la estrategia de la empresa. Representa a la persona o empresa que adquiere los bienes y servicios.',
     },
     {
       termino: 'Empatía',
       significado:
-        'Principio básico necesario para la interacción con clientes, consiste en ponerse en el lugar del otro, sin perder la objetividad.',
+        'Principio básico necesario para la interacción con clientes; consiste en ponerse en el lugar del otro, sin perder la objetividad.',
     },
     {
       termino: 'Interacción',
@@ -216,7 +216,7 @@ export default {
     {
       termino: 'Servicio',
       significado:
-        'Es la combinación de varias cualidades (intangibles) como desempeño, esfuerzo, atención y otros tangibles como un trato amable, un obsequio, los muebles de la sala de recibo entre otros',
+        'Es la combinación de varias cualidades (intangibles) como desempeño, esfuerzo, atención y otros tangibles como un trato amable, un obsequio, los muebles de la sala de recibo, entre otros.',
     },
     {
       termino: 'Valor',
@@ -226,20 +226,78 @@ export default {
   ],
   referencias: [
     {
-      referencia: 'Carlzon, J. (1 de 10 de 1996). El Momento de la Verdad.',
-      link: 'https://pocketbook4you.com/es/read/moments-of-truth',
+      referencia:
+        'Asamblea Nacional Constituyente. (1991). Constitución Política de Colombia.',
+      link: 'https://pdba.georgetown.edu/Constitutions/Colombia/colombia91.pdf',
+    },
+    {
+      referencia: 'Carlzon, J. (1996, 1 de octubre). El momento de la verdad.',
+      link: '',
     },
     {
       referencia:
-        'Da Silva, D. (2020, 4 de agosto). Los 11 tipos de clientes y sus características: todo lo que necesitas saber para mejorar la relación con tus clientes. Zendesk. ',
+        'Cisternas, M. (2018). Inclusión social, económica y política de las personas mayores. Comisión Económica para América Latina y el Caribe (CEPAL).',
+      link:
+        'https://www.cepal.org/es/enfoques/inclusion-social-economica-politica-personas-mayores',
+    },
+    {
+      referencia:
+        'Clark, H. (2020). Resumen del informe de seguimiento de la educación en el mundo. Inclusión y educación: Todos sin excepción. UNESCO.',
+      link:
+        'https://gem-report-2020.unesco.org/wp-content/uploads/2020/06/GEMR_2020-Summary-ES-v8.pdf',
+    },
+    {
+      referencia:
+        'Congreso de la República de Colombia. (2002, 31 de julio). Ley 762 de 2002, por medio de la cual se aprueba la Convención Interamericana para la Eliminación de todas las Formas de Discriminación contra las Personas con Discapacidad.',
+      link:
+        'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8797',
+    },
+    {
+      referencia:
+        'Congreso de la República de Colombia. (2006, 8 de noviembre). Ley 1098 de 2006, por la cual se expide el Código de la Infancia y la Adolescencia.',
+      link:
+        'https://www.oas.org/dil/esp/codigo_de_la_infancia_y_la_adolescencia_colombia.pdf',
+    },
+    {
+      referencia:
+        'Da Silva, D. (2020, 4 de agosto). Los 11 tipos de clientes y sus características: Todo lo que necesitas saber para mejorar la relación con tus clientes. Zendesk.',
       link:
         'https://www.zendesk.com.mx/blog/tipos-de-clientes-caracteristicas/',
     },
     {
       referencia:
-        'Maldonado, Cristian. (2014, septiembre 16). Claves para atender los tipos de clientes que existen. ',
+        'Instituto Colombiano de Normas Técnicas y Certificación. (2013, 11 de diciembre). Norma Técnica Colombiana NTC 6047: Accesibilidad al medio físico. Espacios de servicio al ciudadano en la Administración Pública. Requisitos.',
       link:
-        'https://www.gestiopolis.com/claves-para-atender-los-tipos-de-clientes-que-existen',
+        'https://colaboracion.dnp.gov.co/CDT/Programa%20Nacional%20del%20Servicio%20al%20Ciudadano/NTC6047.pdf',
+    },
+    {
+      referencia:
+        'López, M. J. (2021, marzo). Inclusión laboral: Los 7 mitos más comunes sobre los trabajadores con discapacidad. Fundación Con Trabajo.',
+      link: '',
+    },
+    {
+      referencia:
+        'Maldonado, C. (2014, 16 de septiembre). Claves para atender los tipos de clientes que existen. Gestiopolis.',
+      link:
+        'https://www.gestiopolis.com/claves-para-atender-los-tipos-de-clientes-que-existen/',
+    },
+    {
+      referencia:
+        'Maslow, A. H. (1943). <em>A theory of human motivation</em>. <em>Psychological Review</em>, 50(4), 370–396.',
+      link: 'https://doi.org/10.1037/h0054346',
+    },
+    {
+      referencia:
+        'Organización Mundial de la Salud y Banco Mundial. (2011). Informe mundial sobre la discapacidad. Organización Mundial de la Salud.',
+      link: 'https://www.who.int/es',
+    },
+    {
+      referencia: 'Quiroa, M. (2021). Concepto de cliente. Economipedia.',
+      link: 'https://economipedia.com/definiciones/cliente.html',
+    },
+    {
+      referencia: 'UNESCO. (2020). Liderar el ODS 4: Educación 2030.',
+      link: 'https://www.un.org/sustainabledevelopment/es/',
     },
   ],
   creditos: [
@@ -271,40 +329,40 @@ export default {
         {
           nombre: 'Diana Carolina Jaramillo Rojas',
           cargo: 'Experta temática',
-          centro: 'Centro de Comercio y Servicios Regional - Cauca',
+          centro: 'Centro de Comercio y Servicios - Regional Cauca',
         },
         {
           nombre: 'Nelly Parra Guarín',
           cargo: 'Experta temática',
           centro:
-            'Centro de la Industria, la empresa y los Servicios Regional - Huila',
+            'Centro de la Industria, la empresa y los Servicios - Regional Huila',
         },
         {
           nombre: 'Jaime Alberto Pérez Posada',
           cargo: 'Instructor, especialista técnico en inclusión',
-          centro: 'Centro de Comercio Regional - Antioquia',
+          centro: 'Centro de Comercio - Regional Antioquia',
         },
         {
           nombre: 'Gloria Amparo López Escudero',
           cargo: 'Diseñadora instruccional',
           centro:
-            'Centro de la Industria, la Empresa y Los Servicios - CIES Regional - Norte de Santander',
+            'Centro de la Industria, la Empresa y Los Servicios - CIES - Regional Norte de Santander',
         },
         {
           nombre: 'Alex Baudelino García Gómez',
           cargo: 'Diseñador instruccional',
           centro:
-            'Centro de la Industria, la Empresa y Los Servicios - CIES Regional - Norte de Santander',
+            'Centro de la Industria, la Empresa y Los Servicios - CIES - Regional Norte de Santander',
         },
         {
           nombre: 'Alix Cecilia Chinchilla Rueda',
           cargo: 'Asesora metodológico',
-          centro: 'Centro de Diseño y Metrología Regional - Distrito Capital',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
         },
         {
           nombre: 'Sandra Paticia Hoyos Sepúlveda',
           cargo: 'Corrección de estilo',
-          centro: 'Centro de Diseño y Metrología Regional - Distrito Capital',
+          centro: 'Centro de Diseño y Metrología - Regional Distrito Capital',
         },
       ],
     },
@@ -315,13 +373,13 @@ export default {
           nombre: 'Francisco José Lizcano Reyes',
           cargo: 'Responsable del equipo',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Leyson Fabian Castaño Perez',
           cargo: 'Soporte organizacional',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Carmen Alicia Martínez Torres',
@@ -332,7 +390,7 @@ export default {
           nombre: 'Yuly Rey',
           cargo: 'Diseñadora web',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Fabio Fonseca Arguelles',
@@ -343,7 +401,7 @@ export default {
           nombre: 'Carlos Andrés Díaz Pinto',
           cargo: 'Desarrollo <em>Front-end</em>',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Nelson Iván Vera Briceño',
@@ -353,49 +411,49 @@ export default {
         {
           nombre: 'Zuleidy María Ruíz Torres',
           cargo: 'Producción audiovisual',
-          centro: 'Centro de Comercio y Servicios Regional - Tolima',
+          centro: 'Centro de Comercio y Servicios - Regional Tolima',
         },
         {
           nombre: 'Wilson Andrés Arenales Cáceres',
           cargo: 'Producción audiovisual',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Gilberto Junior Rodríguez Rodríguez',
           cargo: 'Producción audiovisual',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional  Santander',
         },
         {
           nombre: 'Camilo Andrés Bolaño Rey',
           cargo: 'Locución',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Laura Gisselle Murcia Pardo',
           cargo: 'Producción audiovisual',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Laura Ximena Hurtado Villalba',
           cargo: 'Producción audiovisual',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Erika Viviana Sandoval Rojas',
           cargo: 'Validación Ilustración',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
         {
           nombre: 'Yuli Marcela Gómez Tarazona',
           cargo: 'Validación de diseño y contenido',
           centro:
-            'Centro Industrial del Diseño y la Manufactura Regional - Santander',
+            'Centro Industrial del Diseño y la Manufactura - Regional Santander',
         },
       ],
     },

@@ -144,15 +144,15 @@
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Personas con movilidad reducida
-              p Limitaciones para moverse o caminar debido a la falta total o parcial de sus piernas. También a aquellas que teniendo sus piernas no tienen movimiento en estas, o sus movimientos tienen restricciones que provocan limitaciones para desplazarse por sí mismas, de tal forma que necesitan la ayuda de otra persona o de algún instrumento como silla de ruedas, muletas o prótesis.
-              p Se incluyen, además, las personas que tienen limitaciones para desplazarse y que no cuentan con ningún tipo de ayuda, así como a las personas que cojean para caminar y aquellas personas que presentan deficiencias en el movimiento de sus manos y brazos, o carecen de uno de estos miembros, se incluyen dentro de este tipo de discapacidad.
+              p Limitaciones para moverse o caminar debido a la falta total o parcial de sus piernas. También a aquellas que, teniendo sus piernas, no tienen movimiento en estas, o sus movimientos tienen restricciones que provocan limitaciones para desplazarse por sí mismas, de tal forma que necesitan la ayuda de otra persona o de algún instrumento como silla de ruedas, muletas o prótesis.
+              p Se incluyen, además, las personas que tienen limitaciones para desplazarse y que no cuentan con ningún tipo de ayuda, así como a las personas que cojean para caminar y aquellas personas que presentan deficiencias en el movimiento de sus manos y brazos, o carecen de uno de estos miembros; se incluyen dentro de este tipo de discapacidad.
             .col-10.col-lg-5
               figure
                 img(src='@/assets/curso/tema3/6.png', alt='')
           .row.z-2.justify-content-center.align-items-center
             .col-lg-6
               h4.mb-4 Personas con discapacidad intelectual o mental
-              p Hace relación a personas que tuvieron un desarrollo mental incompleto o detenido, lo cual impacta negativamente la realización de sus actividades cotidianas. En general las personas con discapacidad intelectual, aunque de forma más lenta, pueden llegar a alcanzar completa autonomía para el cuidado personal, en actividades de la vida diaria del hogar, en el manejo de la comunidad y sus servicios y en el desarrollo de una ocupación productiva de su interés.
+              p Hace relación a personas que tuvieron un desarrollo mental incompleto o detenido, lo cual impacta negativamente la realización de sus actividades cotidianas. En general, las personas con discapacidad intelectual, aunque de forma más lenta, pueden llegar a alcanzar completa autonomía para el cuidado personal, en actividades de la vida diaria del hogar, en el manejo de la comunidad y sus servicios y en el desarrollo de una ocupación productiva de su interés.
             .col-10.col-lg-5
               figure
                 img(src='@/assets/curso/tema3/7.png', alt='')
@@ -167,7 +167,7 @@
           div.p-5
             h3 Protocolos de atención a personas con discapacidad
             p Algunas consideraciones para tener en cuenta en el momento de la atención al cliente, con personas con algún tipo de discapacidad.
-            a.boton.bgr_3.me-3.text-white(:href="obtenerLink('downloads/Protocolo_atencion_cliente.pdf')" target="_blank" type="application/pdf")
+            a.boton.bgr_3.me-3.text-white(:href="obtenerLink('downloads/Protocolos_atencion_personas_discapacidad.pdf')" target="_blank" type="application/pdf")
               span Descargar
               i.fas.fa-file-download
 
@@ -179,7 +179,7 @@
     p.mb-5 A nivel nacional e internacional, existen varios lineamientos, leyes, decretos y marcos de buenas prácticas asociados a la inclusión y a la discapacidad. A continuación, se exponen algunos de ellos.
 
     h4(data-aos='zoom-in-right').mb-4.mb-lg-5
-      span.etiqueta-title A nivel Internacional, podemos destacar los siguientes hitos:
+      span.etiqueta-title A nivel internacional, podemos destacar los siguientes hitos:
 
     LineaTiempoE.color-secundario.mb-5(data-aos="fade-left")
       .row(titulo="1948")
@@ -188,20 +188,20 @@
             img.img200(src='@/assets/curso/tema3/t3-23.svg', alt='')
         .col-lg-10.mb-4.mb-lg-0
           h4 Declaración Universal de los Derechos Humanos (DUDH) de la ONU
-          p En esta carta firmada en 1948, plantea como un ideal que los seres humanos deben ser libres, gozar de libertades civiles y contar con la implementación de políticas que permitan que las personas no estén en condiciones de pobreza extrema. Si bien no es una ley o un documento obligatorio dado que cuando se promulgó no existía tanta consciencia sobre el tema, sirve actualmente como base para la creación de los Convenios Internacionales de la ONU y son la plataforma para elaborar códigos de inclusión o gobierno corporativo por parte de las empresas respecto al tema de la inclusión.
+          p En esta carta firmada en 1948, plantea como un ideal que los seres humanos deben ser libres, gozar de libertades civiles y contar con la implementación de políticas que permitan que las personas no estén en condiciones de pobreza extrema. Si bien no es una ley o un documento obligatorio, dado que cuando se promulgó no existía tanta conciencia sobre el tema, sirve actualmente como base para la creación de los Convenios Internacionales de la ONU y son la plataforma para elaborar códigos de inclusión o gobierno corporativo por parte de las empresas respecto al tema de la inclusión.
       .row(titulo="1983")
         .col-lg-2.mb-3.mb-lg-0
           figure
             img.img200(src='@/assets/curso/tema3/t3-24.svg', alt='')
         .col-lg-10.mb-4.mb-lg-0
           h4 Convenio de 1983 de la Organización Internacional del Trabajo (OIT)
-          p En esta carta, se plantean acciones para la readaptación profesional y el empleo para las personas inválidas, promoviendo de esta manera lo que ellos denominan el trabajo decente. Aquí se pone explícita la importancia del principio de igualdad de oportunidades entre los trabajadores inválidos y el resto de la fuerza laboral y se indica que debe existir oportunidades de acceso, promoción y conservación del empleo para las personas inválidas, por supuesto acorde con sus elecciones y aptitudes.
+          p En esta carta, se plantean acciones para la readaptación profesional y el empleo para las personas inválidas, promoviendo de esta manera lo que ellos denominan el trabajo decente. Aquí se pone explícita la importancia del principio de igualdad de oportunidades entre los trabajadores inválidos y el resto de la fuerza laboral y se indica que deben existir oportunidades de acceso, promoción y conservación del empleo para las personas inválidas, por supuesto acorde con sus elecciones y aptitudes.
       .row(titulo="2006")
         .col-lg-2.mb-3.mb-lg-0
           figure
             img.img200(src='@/assets/curso/tema3/t3-25.svg', alt='')
         .col-lg-10.mb-4.mb-lg-0
-          h4 Convención sobre los Derechos de las Personas con Discapacidad 
+          h4 Convención sobre los derechos de las personas con Discapacidad 
           p El propósito de la presente Convención es promover, proteger y asegurar el goce pleno y en condiciones de igualdad de todos los derechos humanos y libertades fundamentales por todas las personas con discapacidad, y promover el respeto de su dignidad inherente. 
           p Las personas con discapacidad incluyen a aquellas que tengan deficiencias físicas, mentales, intelectuales o sensoriales a largo plazo que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
       .row(titulo="2015")
@@ -210,9 +210,9 @@
             img.img200(src='@/assets/curso/tema3/t3-26.svg', alt='')
         .col-lg-10.mb-4.mb-lg-0
           h4 Objetivos de Desarrollo Sostenible (ODS) de las Naciones Unidas
-          p Los ODS son 17 objetivos que plantean líneas de acción mundiales para que alrededor de temáticas que se consideran claves, los países y las empresas formulen planes y proyectos. En este sentido, en el objetivo cuatro se hace mención del tema de la inclusión cuando se plantea que debe ser un propósito garantizar una educación inclusiva, equitativa y de calidad para promover oportunidades de aprendizaje. 
+          p Los ODS son 17 objetivos que plantean líneas de acción mundiales para que, alrededor de temáticas que se consideran claves, los países y las empresas formulen planes y proyectos. En este sentido, en el objetivo cuatro se hace mención del tema de la inclusión cuando se plantea que debe ser un propósito garantizar una educación inclusiva, equitativa y de calidad para promover oportunidades de aprendizaje. 
     
-    h4.mb-5 A nivel de nacional, en Colombia, también encontramos importantes sucesos que garantizan los derechos de personas con diversidad de condiciones:
+    h4.mb-5 A nivel nacional, en Colombia, también encontramos importantes sucesos que garantizan los derechos de personas con diversidad de condiciones:
 
     LineaTiempoD.color-primario.mb-5(data-aos="fade-right")
       .row.justify-content-center(numero="1991" titulo="Constitución Política de Colombia")
@@ -220,68 +220,67 @@
           figure
             img(src='@/assets/curso/tema3/t3-27.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 La carta Magna en su artículo 7 enuncia que “El estado reconoce y protege la diversidad étnica y cultural de la Nación Colombiana”. Colombia contempla la importancia de la inclusión, dado que la diversidad es una de las variables que apalancan la aplicación de la inclusión. En su artículo 13, la constitución define que: “Todas las personas nacen libres e iguales ante la ley, recibirán la misma protección y trato de las autoridades y gozarán de los mismos derechos, libertades y oportunidades sin ninguna discriminación por razones de sexo, raza, origen nacional o familiar, lengua, religión, opinión política o filosófica”, este es un claro manifiesto del concepto de inclusión.
+          p.mb-0 La Carta Magna en su artículo 7 enuncia que “El Estado reconoce, y protege la diversidad étnica y cultural de la Nación colombiana”. Colombia contempla la importancia de la inclusión, dado que la diversidad es una de las variables que apalancan la aplicación de la inclusión. En su artículo 13, la Constitución define que: “Todas las personas nacen libres e iguales ante la ley, recibirán la misma protección y trato de las autoridades y gozarán de los mismos derechos, libertades y oportunidades sin ninguna discriminación por razones de sexo, raza, origen nacional o familiar, lengua, religión, opinión política o filosófica”; este es un claro manifiesto del concepto de inclusión.
       .row.justify-content-center(numero="1993" titulo="Ley 100 de 1993")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-28.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Esta es la ley del Sistema de Seguridad Social Integral, allí se plantea que se debe garantizar los derechos de las personas y la comunidad con el fin de obtener una calidad de vida de acuerdo con la dignidad humana. Asimismo, tiene una mención especial y se brindan beneficios especiales a las personas con discapacidad.
+          p.mb-0 Esta es la ley del Sistema de Seguridad Social Integral; allí se plantea que se deben garantizar los derechos de las personas y la comunidad con el fin de obtener una calidad de vida de acuerdo con la dignidad humana. Asimismo, tiene una mención especial y se brindan beneficios especiales a las personas con discapacidad.
       .row.justify-content-center(numero="1994" titulo="Ley General de Educación (Ley 115 de 1994)")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-38.png', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 En su artículo 46 referencia que: “La educación de las personas con limitaciones físicas, sensoriales, psíquicas, cognoscitivas, emocionales o con capacidades 'intelectuales excepcionales, es parte integrante del servicio público educativo”; ello muestra como la inclusión educativa es un tema de importancia dentro de las políticas nacionales en Colombia.
+          p.mb-0 En su artículo 46 referencia que: “La educación de las personas con limitaciones físicas, sensoriales, psíquicas, cognoscitivas, emocionales o con capacidades intelectuales excepcionales, es parte integrante del servicio público educativo”; ello muestra cómo la inclusión educativa es un tema de importancia dentro de las políticas nacionales en Colombia.
       .row.justify-content-center(numero="2006" titulo="Código de la Infancia y la Adolescencia (Ley 1098 de 2006)")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-29.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 En su artículo 202 hace mención a los objetivos de las políticas públicas, definiendo qué se debe “Diseñar y poner en marcha acciones para lograr la inclusión de la población infantil más vulnerable a la vida social en condiciones de igualdad”. Este es un punto interesante, ya que pone de manifiesto un aspecto clave de la inclusión social, relacionado con la prioridad que deben tener los niños (as) en la sociedad.
+          p.mb-0 En su artículo 202 hace mención a los objetivos de las políticas públicas, definiendo que se debe “Diseñar y poner en marcha acciones para lograr la inclusión de la población infantil más vulnerable a la vida social en condiciones de igualdad”. Este es un punto interesante, ya que pone de manifiesto un aspecto clave de la inclusión social, relacionado con la prioridad que deben tener los niños (as) en la sociedad.
       .row.justify-content-center(numero="2009" titulo="Ley 1346 de 2009")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-30.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Esta ley define como un principio general La participación e inclusión plenas y efectivas en la sociedad de las personas con discapacidad, asimismo indica que se debe garantizar su derecho a la justicia, a vivir de forma independiente y ser incluidos en la comunidad, el fomento de su máximo desarrollo académico y social; y define que los Estados deberán garantizar la habilitación y rehabilitación de las personas con discapacidad.
-      .row.justify-content-center(numero="2013" titulo="Disposiciones para garantizar el pleno ejercicio de los derechos de las personas con discapacidad (1618 de 2013)")
+          p.mb-0 Esta ley define como un principio general la participación e inclusión plenas y efectivas en la sociedad de las personas con discapacidad; asimismo; indica que se debe garantizar su derecho a la justicia, a vivir de forma independiente y ser incluidos en la comunidad, el fomento de su máximo desarrollo académico y social; y define que los Estados deberán garantizar la habilitación y rehabilitación de las personas con discapacidad.
+      .row.justify-content-center(numero="2013" titulo="Ley 1618 de 2013")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-31.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Plantea las obligaciones del Estado y de la Sociedad respecto a las personas con discapacidad, los deberes que como sociedad se tienen con ellos y el derecho a la habilitación y a la rehabilitación, de acuerdo con sus posibilidades y necesidades particulares. A su vez, asigna responsables específicos para garantizar la expedición y aplicación de medidas tendientes a garantizar los derechos de las personas con discapacidad.
-      .row.justify-content-center(numero="2013" titulo="Reglamentación Conpes 166 de 2013")
+          p.mb-0 Plantea las obligaciones del Estado y de la sociedad respecto a las personas con discapacidad, los deberes que como sociedad se tienen con ellos y el derecho a la habilitación y a la rehabilitación, de acuerdo con sus posibilidades y necesidades particulares. A su vez, asigna responsables específicos para garantizar la expedición y aplicación de medidas tendientes a garantizar los derechos de las personas con discapacidad.
+      .row.justify-content-center(numero="2013" titulo="Norma Técnica Colombiana (NTC) 6047 de 2013")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-32.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Plantea estrategias para que Colombia avance en temas de Inclusión Social y Discapacidad con el fin de fomentar la igualdad en las oportunidades y la calidad de vida de la población con discapacidad. Las perspectivas que aborda este Conpes son: la transformation de lo público implementando el Observatorio Nacional de Discapacidad – OND e incluyendo a esta población en la información de estudios económicos y sociales con carácter nacional.
-      .row.justify-content-center(numero="2013" titulo="Norma Técnica Colombiana (NTC) 6047 de 2013")
-        .col-sm-8.col-lg-3.mb-3.mb-lg-0
-          figure
-            img(src='@/assets/curso/tema3/t3-33.jpg', alt='')
-        .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Define los requerimientos para la construcción y adecuación de espacios físicos bajo el criterio de ajustes razonables para las entidades de la administración pública y las empresas privadas con funciones públicas, que han sido destinados para el acceso y el servicio de los ciudadanos colombianos. 
+          p.mb-0 Define los requerimientos para la construcción y adecuación de espacios físicos bajo el criterio de ajustes razonables para las entidades de la administración pública y las empresas privadas con funciones públicas, que han sido destinados para el acceso y el servicio de los ciudadanos colombianos.
       .row.justify-content-center(numero="2017" titulo="Decreto 1421 de 2017")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-34.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Aborda la educación inclusiva para la atención de la población con discapacidad, planteando en esta línea los recursos financieros, humanos y técnicos para la atención educativa pertinente y de calidad en la población con discapacidad. También, se plantea el esquema de atención educativa y se plantea como el Ministerio de Educación Nacional (MEN) creará programas para el fomento de la educación superior en la población con discapacidad.
-      .row.justify-content-center(numero="2019" titulo="Ley 1966 de 2019")
+          p.mb-0 Aborda la educación inclusiva para la atención de la población con discapacidad, planteando en esta línea los recursos financieros, humanos y técnicos para la atención educativa pertinente y de calidad en la población con discapacidad. También, se plantea el esquema de atención educativa y se plantea cómo el Ministerio de Educación Nacional (MEN) creará programas para el fomento de la educación superior en la población con discapacidad.
+      .row.justify-content-center(numero="2023" titulo="Ley 2294 de 2023. Plan Nacional de Desarrollo 2022-2026.")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-35.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Establece el régimen de aplicación para garantizar los derechos de las personas con discapacidad mayores de edad, se determina su alcance para realizar diligencias jurídicas, se determina, se definen las características de la persona de apoyo y cuando hacer mención al conflicto de intereses.
-      .row.justify-content-center(numero="2018-2022" titulo="Plan Nacional de Desarrollo Colombia 2018- 2022")
+          p.mb-0 La Ley 2294 de 2023 es la norma que adopta el Plan Nacional de Desarrollo 2022-2026 "Colombia Potencia Mundial de la Vida", convirtiéndose en la hoja de ruta oficial del Estado colombiano durante ese periodo. Su objetivo central es sentar las bases para que el país alcance la paz total, proteja el medio ambiente y reduzca la desigualdad social mediante un presupuesto plurianual de 1.154,8 billones de pesos.
+      .row.justify-content-center(numero="2026" titulo="CONPES 4198 de 2026. Política Nacional de Discapacidad 2026-2035")
         .col-sm-8.col-lg-3.mb-3.mb-lg-0
           figure
             img(src='@/assets/curso/tema3/t3-36.jpg', alt='')
         .col-lg-8.mb-4.mb-lg-0
-          p.mb-0 Establece varios capítulos donde se hace alusión al tema de inclusión: en el ítem asociado a la participación ciudadana, se relaciona la promoción del diálogo, la inclusión democrática y la libertad de cultos para la equidad; en su capítulo del trabajo pone explícito el componente de Trabajo decente, acceso a mercados e ingresos dignos: acelerando la inclusión productiva; asimismo, referencian también un capítulo enfocado en el pacto por la inclusión de todas las personas con discapacidad y en el aspecto de inclusión social se plantea el compromiso de sacar 1,5 millones de personas de la pobreza extrema.
-
+          p.mb-0 El Documento CONPES 4198 de 2026 establece la Política Nacional de Discapacidad 2026-2035, convirtiéndose en la hoja de ruta oficial del Estado colombiano a diez años para garantizar los derechos, la autonomía y la inclusión plena de cerca de tres millones de personas con discapacidad en el país. Aprobado en junio de 2026, proyecta una inversión de 5,66 billones de pesos y coordina 119 acciones entre 27 entidades públicas para superar las barreras sociales, físicas y económicas de esta población.
+      .row.justify-content-center(numero="2026" titulo=" Circular 024 del Ministerio de Educación Nacional")
+        .col-sm-8.col-lg-3.mb-3.mb-lg-0
+          figure
+            img(src='@/assets/curso/tema3/t3-33.jpg', alt='')
+        .col-lg-8.mb-4.mb-lg-0
+          p.mb-0 La Circular 024 de 2026 del Ministerio de Educación Nacional es una norma técnica que imparte directrices obligatorias para garantizar la continuidad de los apoyos especializados y proteger el derecho a la educación inclusiva de los estudiantes con discapacidad en Colombia. Expedida el 31 de marzo de 2026, busca evitar cualquier retroceso en los servicios educativos ya ganados por esta población.
 
 
 </template>
