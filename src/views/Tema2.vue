@@ -442,7 +442,7 @@
       .py-4.py-md-5(titulo="Cliente minucioso")
         .row.justify-content-around.align-items-center
           .col-lg-7.mb-4.mb-lg-0
-            p.mb-4 El cliente minucioso es meticuloso por ende, el tip consiste en la atención a los detalles; se debe mostrar seriedad, seguridad e interés.
+            p.mb-4 El cliente minucioso es meticuloso, por ende, el tip consiste en la atención a los detalles; se debe mostrar seriedad, seguridad e interés.
             p.mb-4 Dar un trato amable y respetuoso.
             p Suministrar respuestas claras y con foco en el objetivo, es decir, dar respuestas precisas.
           .col-6.col-md-4.col-lg-2

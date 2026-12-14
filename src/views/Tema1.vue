@@ -92,7 +92,7 @@
               img.img140(src='@/assets/curso/tema1/t1-4.svg', alt='')
           .col-12.col-lg-9    
             h4 Información pública
-            p.mb-0 Es la información que está publicada para que sea consultada y utilizada por quién considere le puede ser de utilidad.
+            p.mb-0 Es la información que está publicada para que sea consultada y utilizada por quién considere que le puede ser de utilidad.
       .tarjeta.bg-color-primario-p1.p-4(titulo="Información personal")
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0
@@ -108,7 +108,7 @@
               img.img140(src='@/assets/curso/tema1/t1-6.svg', alt='')
           .col-12.col-lg-9    
             h4 Información externa
-            p.mb-0 Es un tipo de información que ha sido creada para ser divulgada y consultada por personas / entes por fuera de la organización/entidad que la produjo. No obstante, quién construye la información define cuál debe ser su uso.
+            p.mb-0 Es un tipo de información que ha sido creada para ser divulgada y consultada por personas/entes por fuera de la organización/entidad que la produjo. No obstante, quien construye la información define cuál debe ser su uso.
       .tarjeta.bg-color-primario-p1.p-4(titulo="Información interna")
         .row.align-items-center.p-4
           .col-12.col-lg-3.align-items-center.mb-3.mb-lg-0

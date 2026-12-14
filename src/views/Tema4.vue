@@ -246,7 +246,7 @@
       .d-none.d-lg-block.col-lg-1
         img.d-none.d-lg-flex(src="@/assets/curso/tema4/waves-2.svg", style="max-width: 90px").mx-auto
       .col-lg-9
-        p.mb-0 En ocasiones se encuentra que, pese al esfuerzo realizado por los clientes internos de la organización, el cliente externo manifiesta inconformidad y presenta una queja, por ello siempre se debe escuchar con amabilidad, respeto y cortesía, incluso el cliente interno debe conservar la serenidad y profesionalismo pese a que en ocasiones el cliente externo se manifieste incomprendido e incómodo. 
+        p.mb-0 En ocasiones se encuentra que, pese al esfuerzo realizado por los clientes internos de la organización, el cliente externo manifiesta inconformidad y presenta una queja; por ello siempre se debe escuchar con amabilidad, respeto y cortesía; incluso el cliente interno debe conservar la serenidad y profesionalismo pese a que en ocasiones el cliente externo se manifieste incomprendido e incómodo. 
 
     .bg_grad-07
       .row.justify-center(data-aos="fade-right")
@@ -256,7 +256,7 @@
         .col-12.col-lg-9.align-items-center(data-aos="fade-left")
           div.mt-4.p-5
             h3 Importante
-            p En ningún momento se debe entrar en discusiones, se debe recibir de forma amable y atenta cualquier reclamación, esta debe ser valorada como oportunidad de mejora del servicio, así mismo debe ser resuelta con prontitud y se debe escalar al área de la empresa correspondiente para que se actúe sobre el problema o la situación que genera la reclamación y de esta manera minimizar futuros requerimientos por situaciones iguales o similares.
+            p En ningún momento se debe entrar en discusiones; se debe recibir de forma amable y atenta cualquier reclamación. Esta debe ser valorada como oportunidad de mejora del servicio; así mismo, debe ser resuelta con prontitud y se debe escalar al área de la empresa correspondiente para que se actúe sobre el problema o la situación que genera la reclamación y de esta manera minimizar futuros requerimientos por situaciones iguales o similares.
 
     .fullwidth-bg.fullwidth-bg--3
     separador
@@ -277,14 +277,14 @@
         .titulo-sexto.color-acento-contenido.mb-4
           h5 Figura 7.
           span Triángulo del servicio
-        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/t4-31-mob.svg", alt="El triángulo del servicio está compuesto por la Compañía, los empleados y los clientes.")
-        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/t4-31.svg", alt="El triángulo del servicio está compuesto por la Compañía, los empleados y los clientes.")
+        img.mb-2.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema4/t4-31-mob.svg", alt="El triángulo del servicio está compuesto por la compañía, los empleados y los clientes.")
+        img.mb-2.d-none.d-sm-block(data-aos="fade-up", src="@/assets/curso/tema4/t4-31.svg", alt="El triángulo del servicio está compuesto por la compañía, los empleados y los clientes.")
 
     .row.justify-content-center
       .col-xl-10
         h4(data-aos='zoom-in-right').mb-4.mb-lg-5
           span.etiqueta-title Triángulo de Servicio
-        p.mb-5 Hay 6 relaciones principales en el triángulo del servicio. Y en función de estas relaciones, hay tres formas de aplicar las tácticas de #[em marketing] y describimos a continuación:
+        p.mb-5 Hay 6 relaciones principales en el triángulo del servicio. Y en función de estas relaciones, hay tres formas de aplicar las tácticas de #[em marketing] que describimos a continuación:
 
     .row.justify-content-center.tema-4.mb-4.mb-lg-5
       .col-xl-10
@@ -323,7 +323,7 @@
                 figure
                   img.img140.mx-auto(src='@/assets/curso/tema4/13.svg', alt='')
               .col-12.col-lg-9
-                p.mb-0 Los sistemas no sólo dejan frustrados a los clientes, sino también a los empleados. Imagine un McDonald's en el que los pedidos tomados en la recepción no llegan a la cocina. O imagine un centro de servicios en el que, aunque haya introducido una reclamación, el empleado no recibe su queja y, por tanto, no le llama. En última instancia, es el empleado con el que te vas a enfadar.
+                p.mb-0 Los sistemas no solo dejan frustrados a los clientes, sino también a los empleados. Imagine un McDonald's en el que los pedidos tomados en la recepción no llegan a la cocina. O imagine un centro de servicios en el que, aunque haya introducido una reclamación, el empleado no recibe su queja y, por tanto, no le llama. En última instancia, es el empleado con el que te vas a enfadar.
           .tarjeta.bgr_7.p-4.p-lg-5(titulo="Empleado-cliente")
             .row.justify-content-center.align-items-center
               .col-12.col-lg-3.mb-3.mb-lg-0
@@ -335,7 +335,7 @@
 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-8.mb-4.mb-lg-0
-        p Esa es la diferencia que pueden crear sus empleados cuando interactúan con los clientes. Hay empresas que ocupan un lugar destacado en el índice de satisfacción de los clientes, sólo porque sus empleados están bien formados y tienen capacidad para tomar sus propias decisiones. Y lo que es más importante, estos empleados tienen el hábito de que #[strong "el cliente es el rey".]
+        p Esa es la diferencia que pueden crear sus empleados cuando interactúan con los clientes. Hay empresas que ocupan un lugar destacado en el índice de satisfacción de los clientes, solo porque sus empleados están bien formados y tienen capacidad para tomar sus propias decisiones. Y lo que es más importante, estos empleados tienen el hábito de que #[strong "el cliente es el rey".]
         p Una vez que sus empleados empiecen a tratar al cliente como si fuera realmente el rey, todo el triángulo del servicio se completará y obtendrá los mejores resultados de todos los procesos empleados.
         .p-4.bg-color-terciario-t1
           .row.align-items-center
@@ -371,7 +371,7 @@
       .col-lg-7
         h5 #[em Marketing] interactivo: 
         p El #[em marketing] que tiene lugar en una tienda minorista, en un restaurante, en un centro comercial, en un banco o en cualquier formato en el que el cliente entre en contacto con el empleado, se conoce como #[em marketing] interactivo. Este #[em marketing] dentro del triángulo de servicios se produce entre los clientes y los empleados.
-        p El #[em marketing] interactivo es también una forma muy eficaz de influir en los clientes. Se utiliza sobre todo para ayudar a los clientes a tomar una decisión de compra. Si un ejecutivo de una tienda ha recibido órdenes de que tiene que liquidar las existencias de Samsung, sólo le dirá las cosas positivas de Samsung e intentará convertir su decisión en la compra de Samsung.
+        p El #[em marketing] interactivo es también una forma muy eficaz de influir en los clientes. Se utiliza sobre todo para ayudar a los clientes a tomar una decisión de compra. Si un ejecutivo de una tienda ha recibido órdenes de que tiene que liquidar las existencias de Samsung, solo le dirá las cosas positivas de Samsung e intentará convertir su decisión en la compra de Samsung.
         p Las distintas formas de #[em marketing] interactivo incluyen la venta personal, la atención al cliente y la interacción con los clientes en las redes sociales u otras plataformas interactivas de este tipo.
       .col-10.col-md-6.col-lg-3
         figure
